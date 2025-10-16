@@ -64,3 +64,42 @@
     box-shadow: 5px 3px 6px rgb(54, 164, 233);
     margin-top: 30px;
 }
+.text{
+   text-align: center;
+   font-size: bold;
+}
+.text2{
+   text-align: center;
+   margin-left: 500px;
+   margin-right: 500px;
+}
+.rasm2{
+    height: 400px;
+}
+.box{
+    background-color: rgb(255, 255, 255);
+    box-shadow: 5px 6px 6px grey;
+    height: 50px;
+    padding-top: 10px;
+    font-size: 20px;
+    margin: 7px;
+}
+/* .b2{
+    background-color: rgb(207, 206, 206);
+    box-shadow: 5px 6px 6px grey;
+    height: 50px;
+    padding-top: 10px;
+    font-size: 20px;
+}.b3{
+    background-color: rgb(207, 206, 206);
+    box-shadow: 5px 6px 6px grey;
+    height: 50px;
+    padding-top: 10px;
+    font-size: 20px;
+}.b4{
+    background-color: rgb(207, 206, 206);
+    box-shadow: 5px 6px 6px grey;
+    height: 50px;
+    padding-top: 10px;
+    font-size: 20px;
+} */
