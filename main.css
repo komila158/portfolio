@@ -63,15 +63,18 @@
     color: rgb(54, 164, 233);
     box-shadow: 5px 3px 6px rgb(54, 164, 233);
     margin-top: 30px;
+    margin-bottom: 40px;
 }
 .text{
    text-align: center;
    font-size: bold;
+   margin-bottom: 20px;
 }
 .text2{
    text-align: center;
    margin-left: 500px;
    margin-right: 500px;
+   margin-bottom: 50px;
 }
 .rasm2{
     height: 400px;
@@ -101,4 +104,8 @@
     color: rgb(54, 164, 233);
     box-shadow: 5px 3px 6px rgb(54, 164, 233);
     margin-top: 30px;
+}
+.sp{
+    background-color: rgb(54, 164, 233);
+    color: white;
 }
