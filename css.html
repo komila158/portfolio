@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./main.css">
+</head>
+<body>
+    <h1>Css mavzular</h1>
+    <pre> <span class="sp">1</span>. Kirish va asoslar
+
+CSS nima va qanday ishlaydi
+
+Sintaksis (selektor { property: value; })
+
+HTML bilan bog‘lash (inline, internal, external)
+
+Kaskad, prioritet va specificity (spetsifikatsiya)
+
+Inheritance (meros olish) va computed values
+
+!important qoidasining ishlatilishi
+
+<span class="sp">2</span>. Selektorlar va pseudo-selektorlar
+
+Tip/element selektorlari (div, p)
+
+ID va class selektorlar (#id, .class)
+
+Universal selektor (*)
+
+Attribut selektorlari ([attr], [attr="val"])
+
+Kombinatorlar (descendant, child (>), adjacent (+), general sibling (~))
+
+Pseudo-classlar (:hover, :active, :focus, :nth-child(), :first-child, :not(), :is(), :where())
+
+Pseudo-elementlar (::before, ::after, ::first-letter, ::first-line, ::marker)
+
+<span class="sp">3</span>. Box model va o‘lchamlar
+
+Margin, border, padding, content
+
+box-sizing (content-box vs border-box)
+
+width/height va overflow (visible, hidden, scroll, auto)
+
+min/max width/height
+
+margin collapse
+
+<span class="sp">4</span>. Pozitsiyalash va oqim
+
+Position: static, relative, absolute, fixed, sticky
+
+z-index va stacking context
+
+float va clear (tarixiy)
+
+display qiymatlari (block, inline, inline-block, none)
+
+<span class="sp">5</span>. Typografiya
+
+font-family, font-size, font-weight, font-style
+
+line-height, letter-spacing, word-spacing
+
+text-align, text-transform, text-decoration
+
+text-overflow (ellipsis), white-space
+
+@font-face (custom fonts) va font loading
+
+<span class="sp">6</span>. Ranglar va fonlar
+
+color, background-color
+
+background-image, gradients (linear, radial, conic)
+
+background-position, background-size, background-repeat
+
+opacity
+
+mix-blend-mode, background-blend-mode
+
+<span class="sp">7</span>. Layout — zamonaviy usullar
+
+Flexbox (display: flex) — asosiy kontseptsiyalar, justify-content, align-items, flex-grow, flex-shrink, flex-basis
+
+CSS Grid — grid-template, grid-auto-flow, grid-gap, grid areas, line-based placement, subgrid
+
+Multi-column layout (column-count, column-gap)
+
+CSS Shapes va float alternativalari
+
+CSS Logical Properties (margin-inline, padding-block va boshqalar)
+
+<span class="sp">8</span>. Javob beruvchi dizayn (Responsive)
+
+Media queries (@media)
+
+Mobile-first vs desktop-first strategiya
+
+Responsive units (%, vw, vh, rem, em, ch)
+
+clamp(), min(), max(), calc()
+
+Container Queries (@container) — agar mavjud bo‘lsa
+
+<span class="sp">9</span>. Transformatsiya va animatsiya
+
+Transforms (translate, rotate, scale, skew, matrix)
+
+transform-origin, transform-style
+
+Transitions (transition-property, duration, timing-function)
+
+Keyframe animatsiyalar (@keyframes)
+
+Animation properties (animation-duration, delay, iteration-count)
+
+<span class="sp">10</span>. Interaktivlik va vizual effektlar
+
+:hover va boshqa state bilan effektlar
+
+Filters (blur, brightness, contrast, saturate)
+
+Backdrop-filter
+
+clip-path va masking
+
+Scroll snapping (scroll-snap-type, scroll-snap-align)
+
+Intersection observer bilan vizual yuklash (JS bilan bog‘liq)
+
+<span class="sp">11</span>. Media & tasvirlar bilan ishlash
+
+object-fit, object-position
+
+image-rendering, image-set()
+
+responsive images (CSS yondashuvi bilan)
+
+SVG styling va animatsiya
+
+<span class="sp">12</span>. CSS direktivalari va qoidalari
+
+@import
+
+@media
+
+@supports
+
+@keyframes
+
+@font-face
+
+@layer (CSS Cascade Layers)
+
+@container (container queries)
+
+@property (custom property registration)
+
+<span class="sp">13</span>. CSS o‘zgaruvchilar (Custom properties)
+
+--my-var ishlatish va var()
+
+scoping va inheritance bilan ishlash
+
+dynamic theming (tema o‘zgartirish)
+
+CSS Houdini / @property (broaden advanced)
+
+<span class="sp">14</span>. Zamonaviy va ilg‘or xususiyatlar
+
+CSS Houdini (Paint API, Layout API)
+
+Container queries
+
+Subgrid (CSS Grid subgrid)
+
+CSS cascade layers (@layer)
+
+:is(), :where() va specificity bilan nozik usullar
+
+Logical properties & Writing modes (vertical-rl, writing-mode)
+
+<span class="sp">15</span>. Accessibility (a11y) va print
+
+Fokusni vizual qilish (focus-visible)
+
+High-contrast rejimlari, prefers-reduced-motion
+
+Print styles (@media print)
+
+Accessible color contrast
+
+<span class="sp">16</span>. Performance va optimizatsiya
+
+Critical CSS va yuklash strategiyalari
+
+CSS bundling va purging (unused CSS olib tashlash)
+
+Reflows va repaints ni kamaytirish
+
+Minimal repaint/transform strategiyalari (transform va opacity afzal)
+
+<span class="sp">17</span>. Arxitektura va kod tashkil etish
+
+BEM, OOCSS, SMACSS
+
+Atomic/Utility CSS (Tailwind uslubidagi yondashuv)
+
+CSS Modules, Scoped CSS (Vue, Svelte)
+
+CSS-in-JS (styled-components, emotion)
+
+Component-based styling va Shadow DOM (web components)
+
+<span class="sp">18</span>. Preprocessors va postprocessors
+
+Sass (SCSS), Less, Stylus (mixins, nesting, variables, functions)
+
+PostCSS, Autoprefixer
+
+Tools: PurgeCSS, cssnano
+
+<span class="sp">19</span>. Testing, debugging va tooling
+
+Browser DevTools (inspect, layout, Performance tab)
+
+Visual regression testing (Percy, Chromatic)
+
+Linters (stylelint)
+
+Source maps va build pipeline (webpack, Vite)
+
+<span class="sp">20</span>. Integratsiya va amaliy misollar
+
+Styling forms, buttons, cards, navbars
+
+Responsive grids va galleries
+
+CSS for complex UI: modals, tooltips, dropdowns
+
+Theming (dark mode, light mode) — prefers-color-scheme va CSS variables
+
+<span class="sp">21</span>. Qo‘shimcha kichik, ammo foydali mavzular
+
+CSS comments
+
+Vendor prefixes va browser support
+
+Compatibility tables (Can I use… bilan aloqador)
+
+Educational concepts: progressive enhancement, graceful degradation</pre>
+</body>
+</html>
