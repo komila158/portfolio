@@ -9,13 +9,13 @@
     text-align: left;
     margin-right: 100px;
     margin-left: 200px;
-    margin-top: 50px;
+    margin-top: 130px;
 }
 .rasm{
     height: 500px;
     width: 500px;
     margin-right: 100px;
-    margin-top: 30px;
+    margin-top: 80px;
 }
 .box1{
     margin-left: 30px;
@@ -42,7 +42,7 @@
     font-size: bold;
     color: rgb(54, 164, 233);
     box-shadow: 5px 3px 6px rgb(54, 164, 233);
-    margin-top: 30px;
+    margin-top: 150px;
 }
 .img{
     text-align: center;
@@ -78,28 +78,27 @@
 }
 .box{
     background-color: rgb(255, 255, 255);
-    box-shadow: 5px 6px 6px grey;
-    height: 50px;
+    box-shadow: 5px 6px 6px rgb(54, 164, 233);
+    height: 200px;
+    width: 200px;
     padding-top: 10px;
     font-size: 20px;
     margin: 7px;
+    color: rgb(54, 164, 233);
+    padding: 60px;
 }
-/* .b2{
-    background-color: rgb(207, 206, 206);
-    box-shadow: 5px 6px 6px grey;
-    height: 50px;
-    padding-top: 10px;
-    font-size: 20px;
-}.b3{
-    background-color: rgb(207, 206, 206);
-    box-shadow: 5px 6px 6px grey;
-    height: 50px;
-    padding-top: 10px;
-    font-size: 20px;
-}.b4{
-    background-color: rgb(207, 206, 206);
-    box-shadow: 5px 6px 6px grey;
-    height: 50px;
-    padding-top: 10px;
-    font-size: 20px;
-} */
+.c3{
+    display: flex;
+    flex-wrap: nowrap;
+    margin-left: 300px;
+}
+.fa-brands{
+    color: rgb(54, 164, 233);
+}
+.contact{
+     text-align: center;
+    font-size: bold;
+    color: rgb(54, 164, 233);
+    box-shadow: 5px 3px 6px rgb(54, 164, 233);
+    margin-top: 30px;
+}
