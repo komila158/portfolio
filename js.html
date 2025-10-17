@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>⚡️ JavaScript — Barcha Mavzular Ro‘yxati</h1>
+    <pre>
+🧩 1. JavaScript asoslari
+
+JavaScript nima va nima uchun ishlatiladi
+
+
+Escape characters (\n, \t, \\)
+
+String methods: length, toUpperCase(), toLowerCase(), slice(), substring(), replace(), includes(), trim(), split(), concat()
+
+Template literals va interpolatsiya
+
+Multiline strings
+
+🔢 2. Raqamlar (Numbers)
+
+Math obyekt: Math.round(), Math.floor(), Math.ceil(), Math.random(), Math.max(), Math.min()
+
+Number methods: toFixed(), toPrecision(), isNaN()
+
+Random sonlar yaratish
+
+🧮 3. Boolean va mantiqiy amallar
+
+Truthy va Falsy qiymatlar
+
+Comparison operatorlari bilan ishlash
+
+Logical kombinatsiyalar (&&, ||, !)
+
+🗂️ 8. Massivlar (Arrays)
+
+Array yaratish va elementlarga murojaat
+
+Array methods:
+
+Asosiy: push(), pop(), shift(), unshift(), indexOf(), includes()
+
+Iteratsiya: forEach(), map(), filter(), reduce(), find(), some(), every()
+
+Saralash va teskari qilish: sort(), reverse()
+
+Spread (...) va Destructuring
+
+Multidimensional arraylar
+
+🧱 9. Obyektlar (Objects)
+
+Obyekt yaratish va xususiyatlar (key: value)
+
+Dot va bracket notatsiya
+
+this kalit so‘zi
+
+Object methods: Object.keys(), Object.values(), Object.entries()
+
+Destructuring
+
+Nested objects
+
+Shallow vs Deep copy
+
+🌀 10. Funksiyalar (Functions)
+
+Function declaration va expression
+
+Arrow function (()=>)
+
+Parametrlar va argumentlar
+
+Default parameters
+
+Return qiymati
+
+Function scope
+
+Callback functions
+
+Anonymous functions
+
+Higher-order functions
+
+🕹️ 11. Shart operatorlari (Conditions)
+
+if, else if, else
+
+switch statement
+
+Ternary operator
+
+Nested conditions
+
+🔁 12. Tsikllar (Loops)
+
+for
+
+while
+
+do...while
+
+for...of (array)
+
+for...in (object)
+
+break va continue
+
+Recursion (rekursiv funksiya)
+
+🧭 13. Scope va hoisting
+
+Global, local, block scope
+
+Lexical scope
+
+Hoisting misollari (var, function)
+
+TDZ (Temporal Dead Zone)
+
+🧮 14. DOM (Document Object Model)
+
+document obyekti
+
+Element tanlash: getElementById, querySelector, querySelectorAll
+
+Element yaratish: createElement, appendChild, remove, innerHTML
+
+Element atributlarini o‘zgartirish
+
+Style o‘zgartirish (element.style)
+
+Class bilan ishlash (classList.add, .remove, .toggle)
+
+Text va HTML bilan ishlash (textContent, innerText, innerHTML)
+
+🧨 15. Hodisalar (Events)
+
+Event turlari: click, change, input, submit, keydown, mousemove va boshqalar
+
+addEventListener() va removeEventListener()
+
+Event object (event.target, event.preventDefault())
+
+Bubbling va Capturing
+
+Inline va external event handlers
+
+💾 16. JSON va LocalStorage
+
+JSON formati ({ "key": "value" })
+
+JSON.stringify() va JSON.parse()
+
+localStorage, sessionStorage
+
+CRUD amallar (setItem, getItem, removeItem, clear)
+
+⏱️ 17. Vaqt funksiyalari
+
+setTimeout(), setInterval(), clearTimeout(), clearInterval()
+
+Timer misollari
+
+Countdown soatlar
+
+⚙️ 18. Error handling
+
+try...catch...finally
+
+throw operatori
+
+Custom errors
+
+Error obyektlari (message, stack)
+
+🧩 19. ES6+ xususiyatlari
+
+let, const
+
+Template literals
+
+Arrow functions
+
+Destructuring (array va object)
+
+Spread va Rest operatorlar
+
+Default parameters
+
+Enhanced object literals
+
+Modules (import / export)
+
+Classes (class, constructor, extends, super)
+
+Promises va async/await
+
+Sets va Maps
+
+🧱 20. Classlar va OOP (Object-Oriented Programming)
+
+class e’lon qilish
+
+constructor
+
+this bilan ishlash
+
+extends va super bilan meros olish
+
+Encapsulation va Private fields (#field)
+
+Static methods
+
+⚡️ 21. Asinxron JavaScript
+
+Callback functions
+
+Promise (resolve, reject, then, catch, finally)
+
+Async / Await
+
+Fetch API (fetch(), .then(), .json())
+
+Error handling (try/catch bilan)
+
+Parallel va Sequential asynchronous flow
+
+🌐 22. API bilan ishlash
+
+REST API tushunchasi
+
+Fetch bilan GET, POST, PUT, DELETE so‘rovlar
+
+Headers, body va response bilan ishlash
+
+JSON ma’lumotlarni olish va chiqarish
+
+API dan ma’lumotni DOMga chiqarish
+
+Axios (agar ishlatilsa)
+
+🧠 23. Advanced mavzular
+
+Closures (funksiya ichida funksiya)
+
+Lexical Environment
+
+Execution Context
+
+Call Stack va Event Loop
+
+Microtask Queue va Macrotask Queue
+
+Debounce va Throttle
+
+Currying
+
+Memoization
+
+IIFE (Immediately Invoked Function Expression)
+
+Module Pattern, Revealing Module Pattern
+
+🧩 24. Data Structure va Algorithm tushunchalari
+
+Stack, Queue, Map, Set
+
+Recursion
+
+Sorting (bubble, selection, insertion)
+
+Searching (linear, binary)
+
+Array va Object manipulation mashqlari
+
+🔐 25. Web Storage va Cookies
+
+localStorage, sessionStorage
+
+Cookies yaratish, o‘qish, o‘chirish
+
+Storage va Cookie farqi
+
+Security: HttpOnly, SameSite, Secure flaglar
+
+🧱 26. Browser API’lar
+
+DOM API
+
+Geolocation API
+
+Notification API
+
+Clipboard API
+
+Web Speech API
+
+Canvas API
+
+Web Storage API
+
+Drag and Drop API
+
+Intersection Observer API
+
+Fetch va Streams
+
+💡 27. Performance optimizatsiya
+
+Debouncing va Throttling
+
+Lazy loading
+
+DOM manipulyatsiyani kamaytirish
+
+Event delegation
+
+Asynchronous loading (defer, async)
+
+🧠 28. Debugging va Testing
+
+console.log, console.warn, console.error
+
+Breakpoints (DevTools)
+
+Chrome DevTools Profiler
+
+JS linters (ESLint)
+
+Unit testing tushunchasi (Jest, Mocha)
+
+⚙️ 29. Build va modular tizimlar
+
+ES Modules (import / export)
+
+CommonJS (require)
+
+Bundlers: Webpack, Vite, Parcel, Rollup
+
+Transpilers: Babel
+
+🚀 30. Zamonaviy amaliy mavzular
+
+Dark mode switch (localStorage bilan)
+
+Dynamic rendering
+
+Form validation
+
+Todo App (CRUD)
+
+Weather API app
+
+Search filter
+
+Pagination
+
+Modal va notification sistemalari
+
+Cart system (localStorage bilan)
+
+Real-time data (API + async/await)
+
+🧠 31. Ilg‘or konsepsiyalar
+
+Event Loop
+
+Callbacks Queue va Microtasks
+
+Promise chaining
+
+WeakMap, WeakSet
+
+Generators va Iterators (function*)
+
+Proxy va Reflect
+
+Symbols va metaprogramming
+
+Error stack tracing</pre>
+</body>
+</html>
