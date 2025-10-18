@@ -124,3 +124,23 @@
     box-shadow: 5px 3px 6px rgb(54, 164, 233);
     margin-top: 30px;
 }
+.card-body{
+    height: 700px;
+    width: 500px;
+}
+.text-center{
+    text-align: center;
+    font-size: bold;
+    color: rgb(54, 164, 233);
+    box-shadow: 5px 3px 6px rgb(54, 164, 233);
+    margin-top: 30px;
+    width: 100%;
+}
+.btn{
+    background-color: rgb(54, 164, 233);
+    color: white;
+    border: 1px solid rgb(54, 164, 233);
+}
+.py-3{
+    background-color: rgb(54, 164, 233);
+}
