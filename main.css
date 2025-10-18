@@ -144,3 +144,18 @@
 .py-3{
     background-color: rgb(54, 164, 233);
 }
+body{
+    background-image: repeating-linear-gradient(360deg , rgb(223, 246, 254), rgb(223, 246, 254), rgb(223, 246, 254));
+}
+.navbar{
+    background-color: rgb(54, 164, 233);
+}
+.nav-link{
+    color: white;
+}
+.card{
+    height: 670px;
+}
+.r5{
+    height: 280px;
+}
